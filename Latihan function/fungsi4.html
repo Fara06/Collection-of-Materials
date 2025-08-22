@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>latihan fungsi soal 4</h2>
+    <input type="text" id="arrayAngka"> <button onclick="kalikanArray()">Kalikan</button>
+    <p id="hasilKali"></p>
+    <script>
+            function kalikanArray() {
+            const inputArray = document.getElementById('arrayAngka').value.split(',');
+            const angkaArray = inputArray.map(Number);
+            const hasil = multiplyArray(angkaArray);
+            document.getElementById('hasilKali').textContent = hasil;
+        }
+
+        function multiplyArray(arr) {
+            return arr.reduce((total, num) => total * num, 1);
+        }
+    </script>
+</body>
+</html>

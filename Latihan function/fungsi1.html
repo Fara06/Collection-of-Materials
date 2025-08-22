@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan fungsi</title>
+</head>
+<body>
+    <h2>latihan fungsi soal 1</h2>
+    <input type="text" id="nama">
+    <button onclick="nama()">submit</button>
+    <p id="hasilNama"></p>
+
+    <script>
+        function nama() {
+            const nama = document.getElementById('nama').value;
+            const hasil = greet(nama);
+            document.getElementById('hasilNama').textContent = hasil;
+        }
+
+        function greet(Nama) {
+            return "Hello, " + Nama + "!";
+        }
+    </script>
+</body>
+</html>

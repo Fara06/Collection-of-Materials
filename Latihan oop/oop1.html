@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan OOP membuat kelas mobil</title>
+</head>
+<body>
+    <script>
+        class Mobil{
+            constructor(merk, model, tahun){
+                this.merk = merk;
+                this.model = model;
+                this.tahun = tahun;
+            }
+            getInfo(){
+                return `Mobil ${this.merk} ${this.model} Tahun ${this.tahun}`;
+            }
+        }
+        const mobil = new Mobil('Ertiga','Suzuki','2024');
+        console.log(mobil.getInfo());
+    </script>
+</body>
+</html>

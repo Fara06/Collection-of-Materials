@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>latihan fungsi soal 2</h2>
+    <input type="number" id="angka1">
+    <input type="number" id="angka2">
+    <button onclick="jumlahkan()">Jumlahkan</button>
+    <p id="hasilPenjumlahan"></p>
+    <script>
+        function jumlahkan() {
+            const angka1 = parseInt(document.getElementById('angka1').value);
+            const angka2 = parseInt(document.getElementById('angka2').value);
+            const hasil = add(angka1, angka2);
+            document.getElementById('hasilPenjumlahan').textContent = hasil;
+        }
+
+        function add(num1, num2) {
+            return num1 + num2;
+        }
+                // Fungsi-fungsi dari soal 1 dan 2
+                function sapa() {
+            // ...
+        }
+    </script>
+</body>
+</html>

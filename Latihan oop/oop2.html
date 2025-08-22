@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan OOP membuat kelas persegi panjang</title>
+</head>
+<body>
+    <script>
+        class PersegiPanjang {
+            constructor(panjang, lebar){
+                this.panjang = panjang
+                this.lebar = lebar
+            }
+            luas(){
+                return this.panjang * this.lebar;
+            }
+            keliling(){
+                return 2 * (this.panjang + this.lebar);
+            }
+        }
+        const PersegiPanjangg = new PersegiPanjang(5,3);
+        console.log(`Luas: ${PersegiPanjangg.luas()}`);
+        console.log(`Keliling: ${PersegiPanjangg.keliling()}`);
+    </script>
+</body>
+</html>

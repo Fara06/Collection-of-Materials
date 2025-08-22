@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan OOP membuat kelas persegi panjang</title>
+</head>
+<body>
+    <script>
+        class AkunBank{
+            constructor(nama, nomorRekening, saldo){
+                this.nama = nama;
+                this.nomorRekening = nomorRekening;
+                this.saldo = saldo;
+            }
+            setorTunai(jumlah){
+                this.saldo += jumlah;
+                console.log(`Setoran berhasil. Saldo kamu sekarang: Rp ${this.saldo}`);
+            }
+            tarikTunai(jumlah){
+                if (jumlah <= this.saldo){
+                    this.saldo -= jumlah;
+                    console.log (`Berhasil di tarik. Saldo kamu sekarang Rp ${this.saldo}`);
+                } else{
+                    console.log ("Saldo kamu tidak cukup");
+                }
+            }
+            cekSaldo(){
+                console.log (`Saldo kamu = Rp ${this.saldo}`);
+            }
+        }
+
+        const akun = new AkunBank('Nailah','11072007', 1000000);
+        akun.setorTunai(500000);
+        akun.tarikTunai(200000);
+        akun.cekSaldo();
+    </script>
+</body>
+</html>

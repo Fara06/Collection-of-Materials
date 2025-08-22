@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>latihan fungsi soal 3</h2>
+    <input type="number" id="angkaGenap">
+    <button onclick="cekGenap()">Cek</button>
+    <p id="hasilGenap"></p>
+    
+    <script>
+            function cekGenap() {
+            const angka = parseInt(document.getElementById('angkaGenap').value);
+            const hasil = isEven(angka);
+            document.getElementById('hasilGenap').textContent = hasil;
+        }
+
+        function isEven(number) {
+            return number % 2 === 0;
+        }
+    </script>
+</body>
+</html>

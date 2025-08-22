@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membuat program js memasukkan nama</title>
+</head>
+<body>
+    <h1>Masukkan nama anda</h1>
+    <form onsubmit="event.preventDefault(); sambutPengguna();">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" required>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="pesan"></p>
+    <h1>Perhitungan Luas Persegi dan Keliling Persegi</h1>
+    <form onsubmit="event.preventDefault(); ">
+        <label for="panjang">Panjang</label>
+        <input type="number" id="panjang" required>
+        <label for="lebar">Lebar</label>
+        <input type="number" id="lebar" required>
+    </form>
+    <button type="submit" onclick="luasPersegiPanjang();">Submit</button>
+    <p id="pesan"></p>
+</body>
+</html>
+<script>
+    function sambutPengguna(){
+        //Mengambil nilai dari input nama
+        const namaPengguna =document.getElementById("nama").value;
+       
+        // Menampilkan pesan sambutan di konsol
+        console.log("selamat datang, " + namaPengguna + "!");
+
+        // Menampilkan pesan ke halaman (opsional)
+        document.getElementById("pesan").innerText = "Selamat datang, " + namaPengguna + "!";
+    }
+</script>
+<script>
+    function luasPersegiPanjang(){
+      
+        const length = parseInt(document.getElementById("panjang").value);
+        const width = parseInt(document.getElementById("lebar").value);
+        const luas = length*width;
+        const keliling = 2*(length+width);
+       console.log("Luas = " + luas + " Keliling = " + keliling);
+        document.getElementById("pesan").innerText = "Luas persegi dengan panjang " + length + " dan lebar " + width + " = " + luas + " cm2. Keliling persegi dengan panjang " + length + " dan lebar " + width + " = " + keliling + " cm.";
+
+      
+    }
+</script>
